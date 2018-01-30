@@ -1,4 +1,4 @@
-- Connecting with auto-connect (saved password in app-data) & going all the way to log-out
+- [[Connecting with auto-connect (saved password in app-data) & going all the way to log-out|Requests:-connect-user-auto-connect]]
 - Connecting with mobile-no + password & going all the way to log-out
 - Connecting with mobile-no + sms-code & going all the way to log-out
 - From main menu, removing a device
