@@ -2,7 +2,7 @@
 - [[Connecting with mobile-no + password & going all the way to log-out|Requests:-connect-user-pass]]
 - [[Connecting with mobile-no + sms-code & going all the way to log-out|Requests:-connect-user-sms]]
 - [[From main menu, removing a device|Requests:-remove-device]]
-- From main menu, adding a device
+- [[From main menu, adding a device|Requests:-adding-device]]
 
 ***
 Devices are controlled by MQTT. Use Wireshark to log it, you can set a filter for just MQTT.
