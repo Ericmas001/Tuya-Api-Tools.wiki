@@ -7,3 +7,6 @@ Cool repos:
 
 Other Cool stuff:
 - https://gist.github.com/bahorn/9bebbbf37c2167f7057aea0244ff2d92
+
+comparing UDP for adding 3x the same device
+ - http://htmlpreview.github.io/?raw.githubusercontent.com/Ericmas001/Tuya-Api-Tools/master/SmartLife.htm
